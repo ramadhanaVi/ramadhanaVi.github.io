@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang=id>
+<head>
+<meta charset=UTF-8>
+<meta name=viewport content="width=device-width,initial-scale=1">
+<title>🧮 Game Matematika dengan Penjelasan</title>
+<script src=devtools.js></script>
+<link rel=stylesheet href=game.css>
+</head>
+<body>
+<div class=game-container>
+<h1>🧮 Game Matematika dengan Penjelasan</h1>
+<div class=timer id=timer>Waktu: 00:00</div>
+<div class=voice-guide>
+<strong>🎵 Panduan Suara:</strong>
+<span class=desktop-only>Tekan tombol <kbd>A</kbd> untuk mendengar soal dibacakan</span>
+<span class=mobile-only>
+<div class=voice-controls>
+<button class=voice-btn onclick=speakQuestion()>🔊 Dengar Soal</button>
+<button class=voice-btn onclick=initializeTTS()>🎤 Aktifkan Suara</button>
+<button class=voice-btn onclick=installIndonesianVoice()>📥 Panduan Install Suara ID</button>
+</div>
+</span>
+<div class=voice-status id=voiceStatus>Memuat suara bahasa Indonesia...</div>
+</div>
+<div class=question id=question>8 + 90 + 2 = ?</div>
+<div class=explanation-section id=explanationSection>
+<div class=explanation-title>
+🎯 <span>Cara Mengerjakan Soal Ini</span>
+</div>
+<div id=explanationContent></div>
+<div class=quick-tip id=quickTipSection>
+<div class=quick-tip-title>
+⚡ Tips Cepat:
+</div>
+<div id=quickTipContent></div>
+</div>
+</div>
+<div class=input-section>
+<input type=number id=answerInput placeholder="Jawaban Anda" autocomplete=off>
+</div>
+<div class=feedback id=feedback></div>
+<div class=buttons>
+<button id=explainBtn onclick=showExplanation()>📚 Penjelasan</button>
+<button id=checkBtn onclick=checkAnswer()>Periksa Jawaban</button>
+<button id=nextBtn onclick=nextQuestion() disabled>Lanjutkan</button>
+</div>
+<div class=stats>
+<div class=stat>
+<div class=stat-number id=correctCount>0</div>
+<div class=stat-label>Benar</div>
+</div>
+<div class=stat>
+<div class=stat-number id=totalCount>1</div>
+<div class=stat-label>Total</div>
+</div>
+<div class=stat>
+<div class=stat-number id=accuracy>0%</div>
+<div class=stat-label>Akurasi</div>
+</div>
+</div>
+</div>
+<div class=footer style=width:100%;height:40px;background-color:#000;position:fixed;bottom:0;left:0>
+<p style=text-align:center;color:#fff;line-height:40px;font-size:14px;margin:0;font-weight:700>
+&copy; Game Ini Dibuat Dengan ❤️ Oleh Raehan Ramadhan | 2025.
+</p>
+</div>
+<script src=game.js></script>
+</body>
+</html>
